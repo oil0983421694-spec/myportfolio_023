@@ -1,0 +1,225 @@
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* กำหนดรูปแบบของหน้าเว็บไซต์ */
+body {
+    font-family: "Fredoka", "Mali", cursive, sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    background-color: #f3e8ff; /* สีม่วงอ่อนละมุนสำหรับพื้นหลังนอกสุด */
+}
+
+/* กล่องหลัก */
+.browser {
+    max-width: 2000px;
+    margin: 0 auto;
+    background: #fcfaff; /* สีขาวอมม่วงอ่อนมากๆ */
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(107, 33, 168, 0.08);
+}
+
+.navbar {
+    background: #e9d5ff;
+    padding: 25px 55px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #4c1d95;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 600;
+    color: #5b21b6;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #9333ea;
+}
+
+.hero {
+    background: #faf5ff;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 60px;
+    display: flex;
+    min-height: 240px;
+}
+
+.profile-icon {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid #d8b4fe;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+/* รูปภาพโปรไฟล์ในวงกลม */
+.profile-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.head {
+    width: 48px;
+    height: 48px;
+    position: absolute;
+    top: 30px;
+    left: 75px;
+}
+
+.body {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    bottom: 0;
+    left: 40px;
+}
+
+.hero-text {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 5px;
+    color: #4c1d95;
+}
+
+.hero-text p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #6b21a8;
+    margin-top: 6px;
+}
+
+/*-----Project Section-----*/
+.project {
+    padding: 15px 48px 55px;
+    background: #e9d5ff;
+}
+
+.project h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #4c1d95;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.project-card {
+    background: #d8b4fe;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(107, 33, 168, 0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 28px rgba(107, 33, 168, 0.18);
+}
+
+.project-image {
+    height: 110px;
+    background: #ffffff;
+    border: 1px solid #f3e8ff;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #6b21a8;
+}
+
+/*-----Contact Section (โทนม่วงพาสเทล)-----*/
+.contact-text h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+    color: #4c1d95; /* สีม่วงเข้มนุ่มๆ */
+}
+
+.contact-text p {
+    font-size: 20px;
+    color: #6b21a8; /* เปลี่ยนจากสีฟ้าสว่าง (aqua) เป็นสีม่วงกลางอ่านง่าย */
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 20px;
+    border: 1.5px solid #d8b4fe; /* เส้นขอบสีม่วงพาสเทล */
+    border-radius: 30px;
+    font-family: "Unkempt", "Mali", cursive, sans-serif;
+    font-size: 20px;
+    color: #4c1d95; /* สีตัวหนังสือตอนพิมพ์ */
+    outline: none;
+    background: #faf5ff; /* พื้นหลังช่องกรอกสีม่วงอ่อนจางๆ */
+    transition: 0.3s;
+}
+
+.contact-form textarea {
+    height: 110px;
+    border-radius: 20px; /* ปรับความโค้งให้เหมาะกับกล่องข้อความใหญ่ */
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #9333ea; /* ขอบเปลี่ยนเป็นสีม่วงสดขึ้นเวลาคลิกพิมพ์ */
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.15);
+}
+
+.contact-form button {
+    width: 150px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 30px;
+    background: #c084fc; /* ปุ่มสีม่วงพาสเทลสดใส */
+    color: #ffffff; /* ตัวหนังสือบนปุ่มสีขาว */
+    font-family: "Unkempt", "Mali", cursive, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #9333ea; /* สีม่วงเข้มขึ้นเวลาเอาเมาส์ชี้ปุ่ม */
+    transform: translateY(-2px);
+}
